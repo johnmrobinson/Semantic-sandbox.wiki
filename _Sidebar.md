@@ -1,3 +1,4 @@
-[[Component-library]]
-[[Home]]
-[[jQuery]]
+
+* [[Component-library]]
+* [[Home]]
+* [[jQuery]]
